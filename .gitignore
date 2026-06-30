@@ -1,0 +1,25 @@
+# =========================
+# ML PROJECT IGNORE (OCT)
+# =========================
+
+# datasets (DO NOT track)
+OCTDL/
+oct2017/
+OCT2017*/
+retinal-OCT-disease-classifier-ViT*/
+
+# archives
+*.zip
+
+# model checkpoints
+*.pth
+
+# system files
+.DS_Store
+
+# Python noise
+__pycache__/
+*.pyc
+
+# notebooks checkpoints
+.ipynb_checkpoints/
