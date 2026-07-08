@@ -13,6 +13,12 @@ retinal-OCT-disease-classifier-ViT*/
 
 # model checkpoints
 *.pth
+*.pt
+
+# virtual environments
+.venv/
+venv/
+env/
 
 # system files
 .DS_Store
